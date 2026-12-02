@@ -2,7 +2,7 @@
 
 Design Engineer | Design Systems Engineer | Product Designer · Puebla, Mexico
 
-[Portfolio](https://sebastianbalderas.com) · [Live Storybook](https://storybook.sebastianbalderas.com) · [LinkedIn](https://www.linkedin.com/in/sebastian-balderas-espinosa/)
+[Portfolio](https://sebastianbalderas.com) · [Live Storybook](https://storybook.sebastianbalderas.com) · [Links](https://sebastianbalderas.com/links) · [LinkedIn](https://www.linkedin.com/in/sebastian-balderas-espinosa/)
 
 ## What I do
 
