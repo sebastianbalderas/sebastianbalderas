@@ -50,7 +50,7 @@ Greater autonomy is not automatically a better outcome. Human review remains whe
 
 ### [Strata — AI-Native System of Action](https://sebastianbalderas.com/case-studies/strata)
 
-Evolved an existing enterprise platform through role-based workflows, state models, permissions, and bounded AI decision surfaces. Narrowed 14 identified users to the 3 the stakeholders identified.
+Evolved an existing enterprise platform through role-based workflows, state models, permissions, and bounded AI decision surfaces. Narrowed 14 identified users to the 3 the stakeholders chose from my proposals.
 
 Results: +40% SLA compliance · +40% throughput · −30% operational delays — a before/after comparison against Orderbahn, the product Strata replaced, measured from the start of the work until Strata's first delivery was complete and validated with qualitative and quantitative user interviews (about six months — the first-delivery measurement window; my work on Strata runs Aug 2024–present).
 
@@ -64,7 +64,7 @@ Designed the Salesforce data-sync mapping and Microsoft 365 integration experien
 
 Designed compliant digital lending and credit workflows for branch staff in nationwide regulated operations (Mexico City).
 
-Result: improved branch-level adoption of digital tools by ~20%.
+Result: ~20% branch-level adoption of digital tools.
 
 ### Grupo Salinas — Foreign-exchange workflows
 
