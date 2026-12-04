@@ -76,7 +76,7 @@ Result: reduced transaction time from 3–4 minutes to ~1.5–2 minutes.
 
 Designed and governed a multi-tier design system with semantic tokens, variables, components, explicit states, behavior, and implementation rules delivered through a versioned Storybook contract.
 
-Result: +35% delivery velocity — product delivery time from stakeholder request to delivery in code, because the components already existed in code instead of being built from scratch.
+Result: +35% delivery velocity — product delivery time from stakeholder request to delivery in code, because the components already existed in code instead of being built from scratch — compared semester over semester, measured by the Product Owner from the product backlog metrics.
 
 The public Storybook linked above is personal implementation evidence, separate from client systems.
 
