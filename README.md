@@ -12,7 +12,7 @@ I help B2B SaaS teams do two things: leave a design system in code that engineer
 - Design system +35% delivery velocity semester over semester, per the Product Owner.
 - Repfabric: ~85% of a 12-module legacy feature set out of the working surface by observed use.
 - L2 autonomy in production (agent drafts, operator reviews and sends); L3 designed and held back.
-- Contract at Agentic Dream to January 2027.
+- Available to start immediately — my contract at Agentic Dream concludes in January 2027
 
 ## Working product
 
